@@ -1,6 +1,6 @@
 {
- "latest": "20261130",
- "asof": "2026-11-30",
+ "latest": "20261201",
+ "asof": "2026-12-01",
  "cards": {
   "key": {
    "name": "今日核心",
@@ -12,11 +12,11 @@
   },
   "lps": {
    "name": "支撑观察",
-   "count": 0
+   "count": 1
   },
   "markup": {
    "name": "拉升观察",
-   "count": 47
+   "count": 16
   },
   "acc": {
    "name": "吸筹观察",
@@ -32,7 +32,7 @@
   },
   "yang": {
    "name": "连续阳线",
-   "count": 523
+   "count": 706
   },
   "panic": {
    "name": "恐慌候选",
@@ -44,15 +44,15 @@
   },
   "breakout": {
    "name": "突破状态",
-   "count": 51
+   "count": 21
   },
   "dist": {
    "name": "派发风险·成熟在区间",
-   "count": 11
+   "count": 9
   },
   "dist_below": {
    "name": "派发风险·已跌破",
-   "count": 152
+   "count": 156
   },
   "dist_break": {
    "name": "放量破带·早期风险",
@@ -60,7 +60,7 @@
   },
   "limitup": {
    "name": "今日涨停",
-   "count": 163
+   "count": 31
   },
   "ascend": {
    "name": "昇腾产业链",
