@@ -1,6 +1,6 @@
 {
- "latest": "20261217",
- "asof": "2026-12-17",
+ "latest": "20261218",
+ "asof": "2026-12-18",
  "cards": {
   "key": {
    "name": "今日核心",
@@ -16,27 +16,27 @@
   },
   "markup": {
    "name": "拉升观察",
-   "count": 19
+   "count": 1
   },
   "acc": {
    "name": "吸筹观察",
-   "count": 14
+   "count": 3
   },
   "spring": {
    "name": "Spring 关键支撑位",
-   "count": 20
+   "count": 13
   },
   "oversold": {
    "name": "超跌低位反弹",
-   "count": 9
+   "count": 4
   },
   "yang": {
    "name": "连续阳线",
-   "count": 378
+   "count": 23
   },
   "panic": {
    "name": "恐慌候选",
-   "count": 1
+   "count": 0
   },
   "retest": {
    "name": "二次测试候选",
@@ -44,7 +44,7 @@
   },
   "breakout": {
    "name": "突破状态",
-   "count": 35
+   "count": 2
   },
   "dist": {
    "name": "派发风险·成熟在区间",
@@ -60,7 +60,7 @@
   },
   "limitup": {
    "name": "今日涨停",
-   "count": 26
+   "count": 3
   },
   "ascend": {
    "name": "昇腾产业链",

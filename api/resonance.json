@@ -1,123 +1,23 @@
 [
   {
-    "code": "688169",
-    "name": "石头科技",
-    "industry": "家用电器"
-  },
-  {
-    "code": "600233",
-    "name": "圆通速递",
-    "industry": "交通运输"
-  },
-  {
-    "code": "000902",
-    "name": "新洋丰",
-    "industry": "基础化工"
-  },
-  {
-    "code": "002708",
-    "name": "光洋股份",
-    "industry": "汽车"
-  },
-  {
-    "code": "301529",
-    "name": "福赛科技",
-    "industry": "汽车"
-  },
-  {
-    "code": "301252",
-    "name": "同星科技",
-    "industry": "家用电器"
-  },
-  {
-    "code": "300461",
-    "name": "田中精机",
-    "industry": "机械设备"
-  },
-  {
     "code": "003021",
     "name": "兆威机电",
-    "industry": "电力设备"
-  },
-  {
-    "code": "001201",
-    "name": "东瑞股份",
-    "industry": "农林牧渔"
-  },
-  {
-    "code": "000026",
-    "name": "飞亚达",
-    "industry": "纺织服饰"
-  },
-  {
-    "code": "002724",
-    "name": "海洋王",
-    "industry": "家用电器"
-  },
-  {
-    "code": "603179",
-    "name": "新泉股份",
-    "industry": "汽车"
-  },
-  {
-    "code": "301261",
-    "name": "恒工精密",
-    "industry": "机械设备"
-  },
-  {
-    "code": "688203",
-    "name": "海正生材",
-    "industry": "基础化工"
-  },
-  {
-    "code": "002472",
-    "name": "双环传动",
-    "industry": "汽车"
-  },
-  {
-    "code": "688787",
-    "name": "海天瑞声",
-    "industry": "计算机"
-  },
-  {
-    "code": "601900",
-    "name": "南方传媒",
-    "industry": "传媒"
-  },
-  {
-    "code": "603939",
-    "name": "益丰药房",
-    "industry": "医药生物"
-  },
-  {
-    "code": "600312",
-    "name": "平高电气",
-    "industry": "电力设备"
+    "industry": "高端制造"
   },
   {
     "code": "300832",
     "name": "新产业",
-    "industry": "医药生物"
+    "industry": "医药"
   },
   {
-    "code": "600189",
-    "name": "泉阳泉",
-    "industry": "食品饮料"
+    "code": "688271",
+    "name": "联影医疗",
+    "industry": "医药"
   },
   {
-    "code": "688585",
-    "name": "上纬新材",
-    "industry": "基础化工"
-  },
-  {
-    "code": "601100",
-    "name": "恒立液压",
-    "industry": "机械设备"
-  },
-  {
-    "code": "601886",
-    "name": "江河集团",
-    "industry": "建筑装饰"
+    "code": "300760",
+    "name": "迈瑞医疗",
+    "industry": "医药"
   },
   {
     "code": "603236",
@@ -125,28 +25,43 @@
     "industry": "通信"
   },
   {
-    "code": "603766",
-    "name": "隆鑫通用",
-    "industry": "汽车"
+    "code": "000039",
+    "name": "中集集团",
+    "industry": "高端制造"
   },
   {
-    "code": "603198",
-    "name": "迎驾贡酒",
-    "industry": "食品饮料"
+    "code": "300628",
+    "name": "亿联网络",
+    "industry": "通信"
   },
   {
-    "code": "002612",
-    "name": "朗姿股份",
-    "industry": "纺织服饰"
+    "code": "300613",
+    "name": "富瀚微",
+    "industry": "半导体"
   },
   {
-    "code": "001979",
-    "name": "招商蛇口",
-    "industry": "房地产"
+    "code": "688518",
+    "name": "联赢激光",
+    "industry": "高端制造"
   },
   {
-    "code": "000729",
-    "name": "燕京啤酒",
-    "industry": "食品饮料"
+    "code": "603019",
+    "name": "中科曙光",
+    "industry": "大科技"
+  },
+  {
+    "code": "603268",
+    "name": "恒力重工",
+    "industry": "高端制造"
+  },
+  {
+    "code": "600150",
+    "name": "中国船舶",
+    "industry": "高端制造"
+  },
+  {
+    "code": "301282",
+    "name": "金禄电子",
+    "industry": "通信"
   }
 ]
