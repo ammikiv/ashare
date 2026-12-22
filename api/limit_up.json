@@ -1,62 +1,57 @@
 [
   {
-    "code": "002432",
-    "name": "九安医疗",
-    "industry": "医药"
+    "code": "000525",
+    "name": "红太阳",
+    "industry": "基础化工"
   },
   {
-    "code": "688131",
-    "name": "皓元医药",
-    "industry": "创新药"
+    "code": "603712",
+    "name": "七一二",
+    "industry": "国防军工"
   },
   {
-    "code": "601360",
-    "name": "三六零",
-    "industry": "大科技"
+    "code": "603777",
+    "name": "来伊份",
+    "industry": "食品饮料"
   },
   {
-    "code": "002104",
-    "name": "恒宝股份",
-    "industry": "通信"
+    "code": "605118",
+    "name": "力鼎光电",
+    "industry": "计算机"
   },
   {
-    "code": "002131",
-    "name": "利欧股份",
-    "industry": "高端制造"
+    "code": "002338",
+    "name": "奥普光电",
+    "industry": "国防军工"
   },
   {
-    "code": "002317",
-    "name": "众生药业",
-    "industry": "创新药"
+    "code": "605179",
+    "name": "一鸣食品",
+    "industry": "食品饮料"
   },
   {
-    "code": "301047",
-    "name": "义翘神州",
-    "industry": "医药"
+    "code": "002366",
+    "name": "融发核电",
+    "industry": "电力设备"
   },
   {
-    "code": "600391",
-    "name": "航发科技",
-    "industry": "高端制造"
+    "code": "002918",
+    "name": "蒙娜丽莎",
+    "industry": "轻工制造"
   },
   {
-    "code": "301080",
-    "name": "百普赛斯",
-    "industry": "创新药"
+    "code": "003026",
+    "name": "中晶科技",
+    "industry": "电子"
   },
   {
-    "code": "002903",
-    "name": "宇环数控",
-    "industry": "高端制造"
+    "code": "603395",
+    "name": "红四方",
+    "industry": "基础化工"
   },
   {
-    "code": "002506",
-    "name": "协鑫集成",
-    "industry": "高端制造"
-  },
-  {
-    "code": "002491",
-    "name": "通鼎互联",
-    "industry": "通信"
+    "code": "603360",
+    "name": "百傲化学",
+    "industry": "基础化工"
   }
 ]

@@ -1,328 +1,143 @@
 [
   {
-    "code": "002583",
-    "name": "海能达",
-    "industry": ""
-  },
-  {
-    "code": "002724",
-    "name": "海洋王",
-    "industry": ""
-  },
-  {
-    "code": "002045",
-    "name": "国光电器",
-    "industry": ""
-  },
-  {
-    "code": "002368",
-    "name": "太极股份",
-    "industry": ""
-  },
-  {
     "code": "688137",
     "name": "近岸蛋白",
-    "industry": ""
-  },
-  {
-    "code": "688210",
-    "name": "统联精密",
-    "industry": ""
-  },
-  {
-    "code": "002268",
-    "name": "电科网安",
-    "industry": ""
-  },
-  {
-    "code": "001317",
-    "name": "三羊马",
-    "industry": ""
-  },
-  {
-    "code": "002432",
-    "name": "九安医疗",
-    "industry": "医药"
-  },
-  {
-    "code": "301608",
-    "name": "博实结",
-    "industry": ""
+    "industry": "医药生物"
   },
   {
     "code": "000796",
     "name": "凯撒旅业",
-    "industry": ""
-  },
-  {
-    "code": "002467",
-    "name": "二六三",
-    "industry": ""
-  },
-  {
-    "code": "300674",
-    "name": "宇信科技",
-    "industry": ""
-  },
-  {
-    "code": "002017",
-    "name": "东信和平",
-    "industry": "通信"
-  },
-  {
-    "code": "603712",
-    "name": "七一二",
-    "industry": ""
-  },
-  {
-    "code": "003004",
-    "name": "声迅股份",
-    "industry": ""
-  },
-  {
-    "code": "002565",
-    "name": "顺灏股份",
-    "industry": ""
-  },
-  {
-    "code": "605188",
-    "name": "国光连锁",
-    "industry": ""
-  },
-  {
-    "code": "688073",
-    "name": "毕得医药",
-    "industry": "医药"
-  },
-  {
-    "code": "600776",
-    "name": "东方通信",
-    "industry": "通信"
-  },
-  {
-    "code": "300611",
-    "name": "美力科技",
-    "industry": ""
-  },
-  {
-    "code": "002104",
-    "name": "恒宝股份",
-    "industry": "通信"
+    "industry": "社会服务"
   },
   {
     "code": "000888",
     "name": "峨眉山Ａ",
-    "industry": ""
+    "industry": "社会服务"
   },
   {
-    "code": "002389",
-    "name": "航天彩虹",
-    "industry": "高端制造"
+    "code": "603712",
+    "name": "七一二",
+    "industry": "国防军工"
   },
   {
-    "code": "000555",
-    "name": "神州信息",
-    "industry": ""
-  },
-  {
-    "code": "688068",
-    "name": "热景生物",
-    "industry": ""
-  },
-  {
-    "code": "001208",
-    "name": "华菱线缆",
-    "industry": "高端制造"
-  },
-  {
-    "code": "000525",
-    "name": "红太阳",
-    "industry": ""
-  },
-  {
-    "code": "002258",
-    "name": "利尔化学",
-    "industry": ""
-  },
-  {
-    "code": "688049",
-    "name": "炬芯科技",
-    "industry": "半导体"
-  },
-  {
-    "code": "300386",
-    "name": "飞天诚信",
-    "industry": ""
-  },
-  {
-    "code": "001326",
-    "name": "联域股份",
-    "industry": ""
-  },
-  {
-    "code": "605179",
-    "name": "一鸣食品",
-    "industry": ""
-  },
-  {
-    "code": "000678",
-    "name": "襄阳轴承",
-    "industry": ""
-  },
-  {
-    "code": "600468",
-    "name": "百利电气",
-    "industry": "高端制造"
+    "code": "002724",
+    "name": "海洋王",
+    "industry": "家用电器"
   },
   {
     "code": "603777",
     "name": "来伊份",
-    "industry": ""
+    "industry": "食品饮料"
   },
   {
-    "code": "688046",
-    "name": "药康生物",
-    "industry": "创新药"
+    "code": "605188",
+    "name": "国光连锁",
+    "industry": "商贸零售"
   },
   {
-    "code": "002987",
-    "name": "京北方",
-    "industry": ""
+    "code": "000525",
+    "name": "红太阳",
+    "industry": "基础化工"
   },
   {
-    "code": "300227",
-    "name": "光韵达",
-    "industry": ""
+    "code": "605179",
+    "name": "一鸣食品",
+    "industry": "食品饮料"
   },
   {
-    "code": "300909",
-    "name": "汇创达",
-    "industry": ""
+    "code": "000566",
+    "name": "海南海药",
+    "industry": "医药生物"
   },
   {
-    "code": "002242",
-    "name": "九阳股份",
-    "industry": ""
+    "code": "300741",
+    "name": "华宝股份",
+    "industry": "基础化工"
   },
   {
-    "code": "300188",
-    "name": "国投智能",
-    "industry": ""
+    "code": "301311",
+    "name": "昆船智能",
+    "industry": "机械设备"
   },
   {
-    "code": "605208",
-    "name": "永茂泰",
-    "industry": ""
+    "code": "000572",
+    "name": "海马汽车",
+    "industry": "汽车"
   },
   {
-    "code": "300363",
-    "name": "博腾股份",
-    "industry": "医药"
+    "code": "002258",
+    "name": "利尔化学",
+    "industry": "基础化工"
   },
   {
-    "code": "300215",
-    "name": "电科院",
-    "industry": ""
+    "code": "002918",
+    "name": "蒙娜丽莎",
+    "industry": "轻工制造"
   },
   {
-    "code": "000818",
-    "name": "航锦科技",
-    "industry": ""
-  },
-  {
-    "code": "603990",
-    "name": "麦迪科技",
-    "industry": ""
-  },
-  {
-    "code": "603316",
-    "name": "诚邦股份",
-    "industry": ""
-  },
-  {
-    "code": "002915",
-    "name": "中欣氟材",
-    "industry": ""
+    "code": "301608",
+    "name": "博实结",
+    "industry": "计算机"
   },
   {
     "code": "002145",
     "name": "钛能化学",
-    "industry": ""
+    "industry": "基础化工"
   },
   {
-    "code": "688772",
-    "name": "珠海冠宇",
-    "industry": "高端制造"
-  },
-  {
-    "code": "002364",
-    "name": "中恒电气",
-    "industry": "高端制造"
+    "code": "002931",
+    "name": "锋龙股份",
+    "industry": "机械设备"
   },
   {
     "code": "688155",
     "name": "先惠技术",
-    "industry": ""
+    "industry": "电力设备"
+  },
+  {
+    "code": "301216",
+    "name": "万凯新材",
+    "industry": "基础化工"
+  },
+  {
+    "code": "688690",
+    "name": "纳微科技",
+    "industry": "医药生物"
+  },
+  {
+    "code": "000678",
+    "name": "襄阳轴承",
+    "industry": "汽车"
+  },
+  {
+    "code": "600428",
+    "name": "中远海特",
+    "industry": "交通运输"
+  },
+  {
+    "code": "003013",
+    "name": "地铁设计",
+    "industry": "建筑装饰"
   },
   {
     "code": "301603",
     "name": "乔锋智能",
-    "industry": "高端制造"
+    "industry": "机械设备"
   },
   {
-    "code": "300860",
-    "name": "锋尚文化",
-    "industry": ""
+    "code": "605208",
+    "name": "永茂泰",
+    "industry": "有色金属"
   },
   {
-    "code": "300558",
-    "name": "贝达药业",
-    "industry": "创新药"
+    "code": "600171",
+    "name": "上海贝岭",
+    "industry": "电子"
   },
   {
-    "code": "000430",
-    "name": "张家界",
-    "industry": ""
-  },
-  {
-    "code": "301357",
-    "name": "北方长龙",
-    "industry": "高端制造"
-  },
-  {
-    "code": "603439",
-    "name": "三力制药",
-    "industry": ""
-  },
-  {
-    "code": "002059",
-    "name": "云南旅游",
-    "industry": ""
-  },
-  {
-    "code": "002493",
-    "name": "荣盛石化",
-    "industry": ""
-  },
-  {
-    "code": "302132",
-    "name": "中航成飞",
-    "industry": "高端制造"
-  },
-  {
-    "code": "300581",
-    "name": "晨曦航空",
-    "industry": ""
-  },
-  {
-    "code": "603123",
-    "name": "翠微股份",
-    "industry": ""
-  },
-  {
-    "code": "300997",
-    "name": "欢乐家",
-    "industry": ""
+    "code": "600320",
+    "name": "振华重工",
+    "industry": "机械设备"
   },
   {
     "code": "601958",
@@ -330,303 +145,328 @@
     "industry": "有色金属"
   },
   {
-    "code": "605011",
-    "name": "杭州热电",
-    "industry": ""
+    "code": "603198",
+    "name": "迎驾贡酒",
+    "industry": "食品饮料"
   },
   {
-    "code": "000815",
-    "name": "美利云",
-    "industry": ""
+    "code": "301376",
+    "name": "致欧科技",
+    "industry": "轻工制造"
   },
   {
-    "code": "300531",
-    "name": "优博讯",
-    "industry": ""
+    "code": "601086",
+    "name": "国芳集团",
+    "industry": "商贸零售"
   },
   {
-    "code": "600428",
-    "name": "中远海特",
-    "industry": ""
+    "code": "600066",
+    "name": "宇通客车",
+    "industry": "汽车"
   },
   {
-    "code": "601606",
-    "name": "长城军工",
-    "industry": "高端制造"
+    "code": "002493",
+    "name": "荣盛石化",
+    "industry": "石油石化"
   },
   {
-    "code": "300741",
-    "name": "华宝股份",
-    "industry": ""
+    "code": "688049",
+    "name": "炬芯科技",
+    "industry": "电子"
   },
   {
-    "code": "002735",
-    "name": "王子新材",
-    "industry": ""
+    "code": "300300",
+    "name": "海峡创新",
+    "industry": "计算机"
   },
   {
-    "code": "002819",
-    "name": "东方中科",
-    "industry": ""
+    "code": "600468",
+    "name": "百利电气",
+    "industry": "电力设备"
   },
   {
-    "code": "002165",
-    "name": "红宝丽",
-    "industry": ""
+    "code": "300039",
+    "name": "上海凯宝",
+    "industry": "医药生物"
   },
   {
-    "code": "300234",
-    "name": "开尔新材",
-    "industry": ""
+    "code": "301305",
+    "name": "朗坤科技",
+    "industry": "环保"
   },
   {
-    "code": "002707",
-    "name": "众信旅游",
-    "industry": ""
+    "code": "000158",
+    "name": "常山北明",
+    "industry": "计算机"
   },
   {
-    "code": "002029",
-    "name": "七匹狼",
-    "industry": ""
+    "code": "000799",
+    "name": "酒鬼酒",
+    "industry": "食品饮料"
   },
   {
-    "code": "002537",
-    "name": "海联金汇",
-    "industry": ""
+    "code": "300487",
+    "name": "蓝晓科技",
+    "industry": "基础化工"
   },
   {
-    "code": "603038",
-    "name": "华立股份",
-    "industry": ""
+    "code": "301035",
+    "name": "润丰股份",
+    "industry": "基础化工"
   },
   {
-    "code": "001258",
-    "name": "立新能源",
-    "industry": ""
-  },
-  {
-    "code": "600693",
-    "name": "东百集团",
-    "industry": ""
-  },
-  {
-    "code": "603259",
-    "name": "药明康德",
-    "industry": "创新药"
-  },
-  {
-    "code": "600103",
-    "name": "青山纸业",
-    "industry": ""
-  },
-  {
-    "code": "301216",
-    "name": "万凯新材",
-    "industry": ""
-  },
-  {
-    "code": "002246",
-    "name": "北化股份",
-    "industry": ""
+    "code": "300997",
+    "name": "欢乐家",
+    "industry": "食品饮料"
   },
   {
     "code": "003006",
     "name": "百亚股份",
-    "industry": ""
+    "industry": "美容护理"
   },
   {
-    "code": "301311",
-    "name": "昆船智能",
-    "industry": ""
-  },
-  {
-    "code": "600415",
-    "name": "小商品城",
-    "industry": ""
-  },
-  {
-    "code": "600828",
-    "name": "茂业商业",
-    "industry": ""
-  },
-  {
-    "code": "603402",
-    "name": "陕西旅游",
-    "industry": ""
-  },
-  {
-    "code": "300740",
-    "name": "水羊股份",
-    "industry": ""
-  },
-  {
-    "code": "002471",
-    "name": "中超控股",
-    "industry": ""
-  },
-  {
-    "code": "600610",
-    "name": "中毅达",
-    "industry": ""
-  },
-  {
-    "code": "603300",
-    "name": "海南华铁",
-    "industry": ""
-  },
-  {
-    "code": "601216",
-    "name": "君正集团",
-    "industry": ""
-  },
-  {
-    "code": "600973",
-    "name": "宝胜股份",
-    "industry": ""
-  },
-  {
-    "code": "600562",
-    "name": "XD国睿科",
-    "industry": "高端制造"
-  },
-  {
-    "code": "002931",
-    "name": "锋龙股份",
-    "industry": "高端制造"
-  },
-  {
-    "code": "601083",
-    "name": "锦江航运",
-    "industry": ""
-  },
-  {
-    "code": "002832",
-    "name": "比音勒芬",
-    "industry": ""
-  },
-  {
-    "code": "600888",
-    "name": "新疆众和",
-    "industry": "有色金属"
-  },
-  {
-    "code": "002300",
-    "name": "太阳电缆",
-    "industry": "高端制造"
-  },
-  {
-    "code": "601116",
-    "name": "三江购物",
-    "industry": ""
-  },
-  {
-    "code": "600644",
-    "name": "乐山电力",
-    "industry": ""
-  },
-  {
-    "code": "600760",
-    "name": "中航沈飞",
-    "industry": "高端制造"
-  },
-  {
-    "code": "000558",
-    "name": "天府文旅",
-    "industry": ""
-  },
-  {
-    "code": "002490",
-    "name": "山东墨龙",
-    "industry": "高端制造"
-  },
-  {
-    "code": "000532",
-    "name": "华金资本",
-    "industry": ""
-  },
-  {
-    "code": "000020",
-    "name": "深华发Ａ",
-    "industry": ""
-  },
-  {
-    "code": "600029",
-    "name": "南方航空",
-    "industry": ""
-  },
-  {
-    "code": "000037",
-    "name": "深南电A",
-    "industry": ""
-  },
-  {
-    "code": "600593",
-    "name": "大连圣亚",
-    "industry": ""
-  },
-  {
-    "code": "603020",
-    "name": "爱普股份",
-    "industry": ""
-  },
-  {
-    "code": "002918",
-    "name": "蒙娜丽莎",
-    "industry": ""
-  },
-  {
-    "code": "600150",
-    "name": "中国船舶",
-    "industry": "高端制造"
-  },
-  {
-    "code": "002728",
-    "name": "特一药业",
-    "industry": ""
-  },
-  {
-    "code": "600857",
-    "name": "宁波中百",
-    "industry": ""
+    "code": "002001",
+    "name": "新和成",
+    "industry": "基础化工"
   },
   {
     "code": "300189",
     "name": "神农种业",
-    "industry": ""
+    "industry": "农林牧渔"
   },
   {
-    "code": "600903",
-    "name": "贵州燃气",
-    "industry": ""
+    "code": "600549",
+    "name": "厦门钨业",
+    "industry": "有色金属"
+  },
+  {
+    "code": "601857",
+    "name": "中国石油",
+    "industry": "石油石化"
+  },
+  {
+    "code": "000410",
+    "name": "沈阳机床",
+    "industry": "机械设备"
+  },
+  {
+    "code": "600809",
+    "name": "山西汾酒",
+    "industry": "食品饮料"
+  },
+  {
+    "code": "002440",
+    "name": "闰土股份",
+    "industry": "基础化工"
+  },
+  {
+    "code": "603393",
+    "name": "新天然气",
+    "industry": "公用事业"
+  },
+  {
+    "code": "002568",
+    "name": "百润股份",
+    "industry": "食品饮料"
+  },
+  {
+    "code": "301606",
+    "name": "绿联科技",
+    "industry": "电子"
+  },
+  {
+    "code": "600885",
+    "name": "宏发股份",
+    "industry": "电力设备"
+  },
+  {
+    "code": "600039",
+    "name": "四川路桥",
+    "industry": "建筑装饰"
+  },
+  {
+    "code": "600862",
+    "name": "中航高科",
+    "industry": "国防军工"
+  },
+  {
+    "code": "600352",
+    "name": "浙江龙盛",
+    "industry": "基础化工"
+  },
+  {
+    "code": "600029",
+    "name": "南方航空",
+    "industry": "交通运输"
+  },
+  {
+    "code": "002165",
+    "name": "红宝丽",
+    "industry": "基础化工"
+  },
+  {
+    "code": "600346",
+    "name": "恒力石化",
+    "industry": "石油石化"
+  },
+  {
+    "code": "601058",
+    "name": "赛轮轮胎",
+    "industry": "汽车"
+  },
+  {
+    "code": "603871",
+    "name": "嘉友国际",
+    "industry": "交通运输"
+  },
+  {
+    "code": "600760",
+    "name": "中航沈飞",
+    "industry": "国防军工"
+  },
+  {
+    "code": "000899",
+    "name": "赣能股份",
+    "industry": "公用事业"
+  },
+  {
+    "code": "002597",
+    "name": "金禾实业",
+    "industry": "基础化工"
+  },
+  {
+    "code": "000533",
+    "name": "顺钠股份",
+    "industry": "电力设备"
+  },
+  {
+    "code": "603998",
+    "name": "方盛制药",
+    "industry": "医药生物"
+  },
+  {
+    "code": "002444",
+    "name": "巨星科技",
+    "industry": "机械设备"
   },
   {
     "code": "600115",
     "name": "中国东航",
-    "industry": ""
+    "industry": "交通运输"
+  },
+  {
+    "code": "603444",
+    "name": "吉比特",
+    "industry": "传媒"
+  },
+  {
+    "code": "000505",
+    "name": "京粮控股",
+    "industry": "农林牧渔"
+  },
+  {
+    "code": "603129",
+    "name": "春风动力",
+    "industry": "汽车"
+  },
+  {
+    "code": "600150",
+    "name": "中国船舶",
+    "industry": "国防军工"
+  },
+  {
+    "code": "000039",
+    "name": "中集集团",
+    "industry": "机械设备"
+  },
+  {
+    "code": "601001",
+    "name": "晋控煤业",
+    "industry": "煤炭"
+  },
+  {
+    "code": "601808",
+    "name": "中海油服",
+    "industry": "石油石化"
+  },
+  {
+    "code": "000157",
+    "name": "中联重科",
+    "industry": "机械设备"
+  },
+  {
+    "code": "000928",
+    "name": "中钢国际",
+    "industry": "建筑装饰"
+  },
+  {
+    "code": "688036",
+    "name": "传音控股",
+    "industry": "电子"
+  },
+  {
+    "code": "603225",
+    "name": "新凤鸣",
+    "industry": "基础化工"
+  },
+  {
+    "code": "000833",
+    "name": "粤桂股份",
+    "industry": "综合"
+  },
+  {
+    "code": "603020",
+    "name": "爱普股份",
+    "industry": "基础化工"
+  },
+  {
+    "code": "601888",
+    "name": "中国中免",
+    "industry": "商贸零售"
+  },
+  {
+    "code": "601038",
+    "name": "一拖股份",
+    "industry": "机械设备"
+  },
+  {
+    "code": "600096",
+    "name": "云天化",
+    "industry": "基础化工"
+  },
+  {
+    "code": "600267",
+    "name": "海正药业",
+    "industry": "医药生物"
   },
   {
     "code": "601688",
     "name": "华泰证券",
-    "industry": "金融"
-  },
-  {
-    "code": "000759",
-    "name": "中百集团",
-    "industry": ""
-  },
-  {
-    "code": "002157",
-    "name": "正邦科技",
-    "industry": ""
+    "industry": "非银金融"
   },
   {
     "code": "601669",
     "name": "中国电建",
-    "industry": ""
+    "industry": "建筑装饰"
   },
   {
-    "code": "601628",
-    "name": "中国人寿",
-    "industry": "金融"
+    "code": "000830",
+    "name": "鲁西化工",
+    "industry": "基础化工"
+  },
+  {
+    "code": "300012",
+    "name": "华测检测",
+    "industry": "社会服务"
+  },
+  {
+    "code": "600754",
+    "name": "锦江酒店",
+    "industry": "社会服务"
+  },
+  {
+    "code": "601717",
+    "name": "中创智领",
+    "industry": "机械设备"
   }
 ]

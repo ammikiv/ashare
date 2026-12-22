@@ -1,57 +1,57 @@
 [
   {
-    "code": "603283",
-    "name": "赛腾股份",
-    "industry": "高端制造"
+    "code": "003006",
+    "name": "百亚股份",
+    "industry": "美容护理"
   },
   {
-    "code": "688668",
-    "name": "鼎通科技",
-    "industry": "通信"
+    "code": "301421",
+    "name": "波长光电",
+    "industry": "电子"
   },
   {
-    "code": "301018",
-    "name": "申菱环境",
-    "industry": "高端制造"
+    "code": "000002",
+    "name": "万科Ａ",
+    "industry": "房地产"
   },
   {
-    "code": "300548",
-    "name": "长芯博创",
-    "industry": "通信"
+    "code": "002640",
+    "name": "跨境通",
+    "industry": "商贸零售"
   },
   {
-    "code": "301183",
-    "name": "东田微",
-    "industry": "半导体"
+    "code": "300243",
+    "name": "瑞丰高材",
+    "industry": "基础化工"
   },
   {
-    "code": "301205",
-    "name": "联特科技",
-    "industry": "通信"
-  },
-  {
-    "code": "300990",
-    "name": "同飞股份",
-    "industry": "高端制造"
+    "code": "002161",
+    "name": "远望谷",
+    "industry": "电子"
   },
   {
     "code": "300456",
     "name": "赛微电子",
-    "industry": "半导体"
+    "industry": "电子"
   },
   {
-    "code": "301217",
-    "name": "铜冠铜箔",
-    "industry": "高端制造"
+    "code": "002739",
+    "name": "儒意电影",
+    "industry": "传媒"
+  },
+  {
+    "code": "301095",
+    "name": "广立微",
+    "industry": "计算机"
+  },
+  {
+    "code": "000402",
+    "name": "金融街",
+    "industry": "房地产"
   },
   {
     "code": "603127",
     "name": "昭衍新药",
-    "industry": "创新药"
-  },
-  {
-    "code": "300857",
-    "name": "协创数据",
-    "industry": "大科技"
+    "industry": "医药生物"
   }
 ]
