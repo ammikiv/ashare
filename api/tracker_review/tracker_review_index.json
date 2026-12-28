@@ -1,6 +1,6 @@
 {
  "schema": "tracker_review_index/v1",
- "latest": "20261225",
+ "latest": "20261228",
  "snapshots": [
   {
    "tag": "20260923",
@@ -337,6 +337,14 @@
    "matured": 0,
    "hit5_rate": 61.8,
    "avg_ret20": -4.45
+  },
+  {
+   "tag": "20261228",
+   "n": 1088,
+   "active": 1068,
+   "matured": 19,
+   "hit5_rate": 62.9,
+   "avg_ret20": -4.03
   }
  ]
 }
