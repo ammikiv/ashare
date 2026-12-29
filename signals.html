@@ -182,6 +182,7 @@ tbody tr.res:hover td{background:#fbe6e3}
     <a href="list.html">全池 ↗</a>
     <a href="tracker.html">跟踪 ↗</a>
     <a href="signals.html" class="on">信号共振</a>
+    <a href="themes.html" target="_blank" rel="noopener">题材看板 ↗</a>
   </div>
 </nav>
 <div class="wrap">
@@ -303,7 +304,7 @@ const sel = () => ({
 document.title = '跨类技术共振看板 · ' + D.asof;
 document.getElementById('sub').textContent =
   /* 板块维度必须写在页面上：二级 126 个 vs 一级 31 个，不注明的话读者会以为数据变了 */
-  `池 ${D.pool}${D.pool_tag ? ' ' + D.pool_tag : ''}（有效 ${D.pool_valid} 只）· 板块维度 ${D.ind_dim}（${IND.length} 个，命中 ${D.ind_cover.used}/${D.ind_cover.total} 只）· 共振口径 = 命中类别 ≥ ${D.min_classes}（同族凑数不算共振）· 生成 2026-12-29 19:26`;
+  `池 ${D.pool}${D.pool_tag ? ' ' + D.pool_tag : ''}（有效 ${D.pool_valid} 只）· 板块维度 ${D.ind_dim}（${IND.length} 个，命中 ${D.ind_cover.used}/${D.ind_cover.total} 只）· 共振口径 = 命中类别 ≥ ${D.min_classes}（同族凑数不算共振）· 生成 2026-12-29 20:21`;
 const rate = D.counts.resonance / D.pool_valid * 100;
 document.getElementById('kpis').innerHTML =
   `<div class="kpi hot"><b>${D.counts.resonance}</b><span>共振（≥${D.min_classes} 类）</span>
