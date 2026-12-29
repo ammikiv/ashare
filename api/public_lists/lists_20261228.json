@@ -2,16 +2,6 @@
  "asof": "2026-12-28",
  "tag": "20261228",
  "cards": {
-  "key": {
-   "name": "今日核心",
-   "count": 0,
-   "items": []
-  },
-  "track": {
-   "name": "待确认观察",
-   "count": 0,
-   "items": []
-  },
   "lps": {
    "name": "支撑观察",
    "count": 0,
@@ -1005,7 +995,7 @@
    "items": []
   },
   "dist_below": {
-   "name": "派发风险·已跌破",
+   "name": "破位后观察",
    "count": 0,
    "items": []
   },
@@ -1277,5 +1267,9 @@
     }
    ]
   }
- }
+ },
+ "retired_cards": [
+  "key",
+  "track"
+ ]
 }

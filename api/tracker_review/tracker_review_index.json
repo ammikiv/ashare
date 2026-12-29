@@ -1,6 +1,6 @@
 {
  "schema": "tracker_review_index/v1",
- "latest": "20261228",
+ "latest": "20261229",
  "snapshots": [
   {
    "tag": "20260923",
@@ -8,7 +8,8 @@
    "active": 76,
    "matured": 0,
    "hit5_rate": null,
-   "avg_ret20": null
+   "avg_ret20": null,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20260924",
@@ -16,7 +17,8 @@
    "active": 95,
    "matured": 0,
    "hit5_rate": null,
-   "avg_ret20": null
+   "avg_ret20": null,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20260926",
@@ -24,7 +26,8 @@
    "active": 109,
    "matured": 0,
    "hit5_rate": null,
-   "avg_ret20": null
+   "avg_ret20": null,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20260928",
@@ -32,7 +35,8 @@
    "active": 128,
    "matured": 0,
    "hit5_rate": null,
-   "avg_ret20": null
+   "avg_ret20": null,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20260929",
@@ -40,7 +44,8 @@
    "active": 155,
    "matured": 0,
    "hit5_rate": null,
-   "avg_ret20": null
+   "avg_ret20": null,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20260930",
@@ -48,7 +53,8 @@
    "active": 183,
    "matured": 0,
    "hit5_rate": null,
-   "avg_ret20": null
+   "avg_ret20": null,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20261008",
@@ -56,7 +62,8 @@
    "active": 205,
    "matured": 0,
    "hit5_rate": null,
-   "avg_ret20": null
+   "avg_ret20": null,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20261009",
@@ -64,7 +71,8 @@
    "active": 235,
    "matured": 0,
    "hit5_rate": null,
-   "avg_ret20": null
+   "avg_ret20": null,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20261012",
@@ -72,7 +80,8 @@
    "active": 265,
    "matured": 0,
    "hit5_rate": null,
-   "avg_ret20": null
+   "avg_ret20": null,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20261013",
@@ -80,7 +89,8 @@
    "active": 296,
    "matured": 0,
    "hit5_rate": null,
-   "avg_ret20": null
+   "avg_ret20": null,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20261015",
@@ -88,7 +98,8 @@
    "active": 327,
    "matured": 0,
    "hit5_rate": null,
-   "avg_ret20": null
+   "avg_ret20": null,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20261016",
@@ -96,7 +107,8 @@
    "active": 359,
    "matured": 0,
    "hit5_rate": null,
-   "avg_ret20": null
+   "avg_ret20": null,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20261019",
@@ -104,7 +116,8 @@
    "active": 371,
    "matured": 0,
    "hit5_rate": null,
-   "avg_ret20": null
+   "avg_ret20": null,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20261020",
@@ -112,7 +125,8 @@
    "active": 402,
    "matured": 0,
    "hit5_rate": null,
-   "avg_ret20": null
+   "avg_ret20": null,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20261021",
@@ -120,7 +134,8 @@
    "active": 434,
    "matured": 0,
    "hit5_rate": null,
-   "avg_ret20": null
+   "avg_ret20": null,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20261022",
@@ -128,7 +143,8 @@
    "active": 465,
    "matured": 0,
    "hit5_rate": null,
-   "avg_ret20": null
+   "avg_ret20": null,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20261023",
@@ -136,7 +152,8 @@
    "active": 495,
    "matured": 0,
    "hit5_rate": null,
-   "avg_ret20": null
+   "avg_ret20": null,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20261026",
@@ -144,7 +161,8 @@
    "active": 525,
    "matured": 0,
    "hit5_rate": 57.9,
-   "avg_ret20": -26.61
+   "avg_ret20": -26.61,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20261027",
@@ -152,7 +170,8 @@
    "active": 557,
    "matured": 0,
    "hit5_rate": 55.3,
-   "avg_ret20": -25.05
+   "avg_ret20": -25.05,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20261028",
@@ -160,7 +179,8 @@
    "active": 588,
    "matured": 0,
    "hit5_rate": 50.9,
-   "avg_ret20": -23.73
+   "avg_ret20": -23.73,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20261029",
@@ -168,7 +188,8 @@
    "active": 620,
    "matured": 0,
    "hit5_rate": 47.4,
-   "avg_ret20": -23.19
+   "avg_ret20": -23.19,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20261030",
@@ -176,7 +197,8 @@
    "active": 652,
    "matured": 0,
    "hit5_rate": 47.7,
-   "avg_ret20": -22.47
+   "avg_ret20": -22.47,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20261103",
@@ -184,7 +206,8 @@
    "active": 683,
    "matured": 0,
    "hit5_rate": 48.4,
-   "avg_ret20": -21.72
+   "avg_ret20": -21.72,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20261104",
@@ -192,7 +215,8 @@
    "active": 713,
    "matured": 0,
    "hit5_rate": 51.7,
-   "avg_ret20": -10.56
+   "avg_ret20": -10.56,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20261113",
@@ -200,7 +224,8 @@
    "active": 713,
    "matured": 0,
    "hit5_rate": 53.8,
-   "avg_ret20": -9.44
+   "avg_ret20": -9.44,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20261118",
@@ -208,7 +233,8 @@
    "active": 742,
    "matured": 0,
    "hit5_rate": 54.0,
-   "avg_ret20": -8.54
+   "avg_ret20": -8.54,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20261119",
@@ -216,7 +242,8 @@
    "active": 771,
    "matured": 0,
    "hit5_rate": 54.6,
-   "avg_ret20": -8.45
+   "avg_ret20": -8.45,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20261120",
@@ -224,7 +251,8 @@
    "active": 800,
    "matured": 0,
    "hit5_rate": 55.7,
-   "avg_ret20": -8.51
+   "avg_ret20": -8.51,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20261123",
@@ -232,7 +260,8 @@
    "active": 830,
    "matured": 0,
    "hit5_rate": 55.4,
-   "avg_ret20": -8.44
+   "avg_ret20": -8.44,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20261125",
@@ -240,7 +269,8 @@
    "active": 865,
    "matured": 0,
    "hit5_rate": 55.0,
-   "avg_ret20": -8.53
+   "avg_ret20": -8.53,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20261126",
@@ -248,7 +278,8 @@
    "active": 901,
    "matured": 0,
    "hit5_rate": 56.0,
-   "avg_ret20": -8.4
+   "avg_ret20": -8.4,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20261127",
@@ -256,7 +287,8 @@
    "active": 936,
    "matured": 0,
    "hit5_rate": 56.5,
-   "avg_ret20": -8.07
+   "avg_ret20": -8.07,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20261130",
@@ -264,7 +296,8 @@
    "active": 970,
    "matured": 0,
    "hit5_rate": 57.9,
-   "avg_ret20": -7.54
+   "avg_ret20": -7.54,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20261201",
@@ -272,7 +305,8 @@
    "active": 1004,
    "matured": 0,
    "hit5_rate": 59.7,
-   "avg_ret20": -6.41
+   "avg_ret20": -6.41,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20261216",
@@ -280,7 +314,8 @@
    "active": 1013,
    "matured": 0,
    "hit5_rate": 59.7,
-   "avg_ret20": -6.41
+   "avg_ret20": -6.41,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20261217",
@@ -288,7 +323,8 @@
    "active": 1022,
    "matured": 0,
    "hit5_rate": 59.7,
-   "avg_ret20": -6.41
+   "avg_ret20": -6.41,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20261218",
@@ -296,7 +332,8 @@
    "active": 1031,
    "matured": 0,
    "hit5_rate": 59.7,
-   "avg_ret20": -6.41
+   "avg_ret20": -6.41,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20261221",
@@ -304,7 +341,8 @@
    "active": 1039,
    "matured": 0,
    "hit5_rate": 59.7,
-   "avg_ret20": -6.41
+   "avg_ret20": -6.41,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20261222",
@@ -312,7 +350,8 @@
    "active": 1048,
    "matured": 0,
    "hit5_rate": 60.1,
-   "avg_ret20": -5.88
+   "avg_ret20": -5.88,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20261223",
@@ -320,7 +359,8 @@
    "active": 1057,
    "matured": 0,
    "hit5_rate": 60.4,
-   "avg_ret20": -5.42
+   "avg_ret20": -5.42,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20261224",
@@ -328,7 +368,8 @@
    "active": 1067,
    "matured": 0,
    "hit5_rate": 61.3,
-   "avg_ret20": -4.79
+   "avg_ret20": -4.79,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20261225",
@@ -336,15 +377,24 @@
    "active": 1077,
    "matured": 0,
    "hit5_rate": 61.8,
-   "avg_ret20": -4.45
+   "avg_ret20": -4.45,
+   "revised_at": "2026-12-29T13:16:53"
   },
   {
    "tag": "20261228",
    "n": 1088,
-   "active": 1068,
-   "matured": 19,
-   "hit5_rate": 62.9,
-   "avg_ret20": -4.03
+   "active": 959,
+   "matured": 128,
+   "hit5_rate": 63.8,
+   "avg_ret20": -3.73
+  },
+  {
+   "tag": "20261229",
+   "n": 1097,
+   "active": 941,
+   "matured": 155,
+   "hit5_rate": 64.0,
+   "avg_ret20": -3.73
   }
  ]
 }
