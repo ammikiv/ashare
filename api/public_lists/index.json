@@ -12,7 +12,7 @@
   },
   "acc": {
    "name": "吸筹观察",
-   "count": 12
+   "count": 10
   },
   "spring": {
    "name": "Spring 关键支撑位",
@@ -20,11 +20,11 @@
   },
   "oversold": {
    "name": "超跌低位反弹",
-   "count": 10
+   "count": 8
   },
   "yang": {
    "name": "连续阳线",
-   "count": 291
+   "count": 287
   },
   "panic": {
    "name": "恐慌候选",
